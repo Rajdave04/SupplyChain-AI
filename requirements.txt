@@ -1,0 +1,27 @@
+fastapi==0.121.3
+uvicorn==0.38.0
+httpx==0.28.1
+pydantic==2.12.4
+python-dotenv==1.2.1
+python-multipart==0.0.22
+SQLAlchemy==2.0.45
+psycopg[binary]==3.2.13
+sqlglot==28.0.0
+langgraph==1.0.5
+langchain-core==1.2.5
+langchain-groq==1.1.1
+langsmith==0.16.12
+huggingface-hub==0.36.2
+sentence-transformers==5.1.2
+torch==2.8.0
+transformers==4.57.3
+numpy==2.2.6
+pandas==2.3.3
+pyarrow==22.0.0
+streamlit==1.52.2
+plotly==6.5.0
+pydeck==0.9.1
+pypdf==6.12.0
+pytest==9.0.2
+ruff==0.14.14
+pgserver==0.1.4; python_version < "3.13" and platform_machine != "ARM64"
